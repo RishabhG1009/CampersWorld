@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.mapboxgl-popup-content {
+  padding: 12px 16px;
+  border-radius: 8px;
+}
+
+.mapboxgl-popup-content a {
+  color: #059669;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.mapboxgl-popup-content a:hover {
+  text-decoration: underline;
+}
